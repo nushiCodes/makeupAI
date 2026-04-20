@@ -1,0 +1,294 @@
+[
+  {
+    "name": "Formaldehyde",
+    "reason": "Known carcinogen"
+  },
+  {
+    "name": "Paraformaldehyde",
+    "reason": "Releases formaldehyde; carcinogenic"
+  },
+  {
+    "name": "Methylene glycol",
+    "reason": "Releases formaldehyde; carcinogenic"
+  },
+  {
+    "name": "Quaternium-15",
+    "reason": "Formaldehyde-releasing preservative"
+  },
+  {
+    "name": "Mercury",
+    "reason": "Damages kidneys and nervous system"
+  },
+  {
+    "name": "Lead",
+    "reason": "Neurotoxic; harmful to multiple organs"
+  },
+  {
+    "name": "Arsenic",
+    "reason": "Carcinogenic; toxic to organs"
+  },
+  {
+    "name": "Cadmium",
+    "reason": "Toxic heavy metal; organ damage"
+  },
+  {
+    "name": "Chromium",
+    "reason": "Skin irritation; carcinogenic forms exist"
+  },
+  {
+    "name": "Aluminum",
+    "reason": "Neurotoxicity concerns"
+  },
+  {
+    "name": "Dibutyl phthalate (DBP)",
+    "reason": "Endocrine disruptor; reproductive toxicity"
+  },
+  {
+    "name": "Diethylhexyl phthalate (DEHP)",
+    "reason": "Endocrine disruptor; reproductive toxicity"
+  },
+  {
+    "name": "Methylparaben",
+    "reason": "Hormone disruption; endocrine effects"
+  },
+  {
+    "name": "Propylparaben",
+    "reason": "Hormone disruption; endocrine effects"
+  },
+  {
+    "name": "Butylparaben",
+    "reason": "Hormone disruption; endocrine effects"
+  },
+  {
+    "name": "Isobutyl paraben",
+    "reason": "Hormone disruption; reproductive harm"
+  },
+  {
+    "name": "Isopropyl paraben",
+    "reason": "Hormone disruption; reproductive harm"
+  },
+  {
+    "name": "Methylisothiazolinone (MIT)",
+    "reason": "Skin irritation; allergen"
+  },
+  {
+    "name": "Methylchloroisothiazolinone (MCIT)",
+    "reason": "Skin irritation; allergen"
+  },
+  {
+    "name": "1,4-Dioxane",
+    "reason": "Contaminant; linked to cancer"
+  },
+  {
+    "name": "Toluene",
+    "reason": "Toxic; affects nervous system"
+  },
+  {
+    "name": "Resorcinol",
+    "reason": "Skin irritation; endocrine disruption"
+  },
+  {
+    "name": "Coal tar",
+    "reason": "Contains carcinogenic PAHs"
+  },
+  {
+    "name": "Polycyclic aromatic hydrocarbons (PAHs)",
+    "reason": "Carcinogenic contaminants"
+  },
+  {
+    "name": "Ethyl acrylate",
+    "reason": "Skin, eye, and respiratory irritation"
+  },
+  {
+    "name": "Ethyl methacrylate",
+    "reason": "Skin and respiratory irritation"
+  },
+  {
+    "name": "Methyl methacrylate",
+    "reason": "Toxic; causes skin and respiratory issues"
+  },
+  {
+    "name": "Benzophenone",
+    "reason": "Endocrine disruption; possible carcinogen"
+  },
+  {
+    "name": "Benzophenone-2 (BP-2)",
+    "reason": "Hormone disruption; toxic"
+  },
+  {
+    "name": "Oxybenzone (Benzophenone-3)",
+    "reason": "Endocrine disruptor; organ toxicity"
+  },
+  {
+    "name": "PABA (Para-aminobenzoic acid)",
+    "reason": "May cause endocrine disruption and skin reactions"
+  },
+  {
+    "name": "Octinoxate (Ethoxycinnamate)",
+    "reason": "Endocrine disruptor; hormonal effects"
+  },
+  {
+    "name": "Homosalate",
+    "reason": "Hormone disruption; bioaccumulative"
+  },
+  {
+    "name": "Hydroquinone",
+    "reason": "Linked to cancer; organ toxicity"
+  },
+  {
+    "name": "Carbon black",
+    "reason": "Possible carcinogen; organ toxicity"
+  },
+  {
+    "name": "Butylated hydroxyanisole (BHA)",
+    "reason": "Endocrine disruption; possible carcinogen"
+  },
+  {
+    "name": "Butylated hydroxytoluene (BHT)",
+    "reason": "Endocrine disruption; organ toxicity"
+  },
+  {
+    "name": "Triclosan",
+    "reason": "Endocrine disruptor; skin irritant"
+  },
+  {
+    "name": "Talc",
+    "reason": "Linked to ovarian cancer; inhalation risk"
+  },
+  {
+    "name": "Ammonia",
+    "reason": "Respiratory and skin irritation"
+  },
+  {
+    "name": "Polyethylene glycols (PEGs)",
+    "reason": "May contain contaminants like 1,4-dioxane"
+  },
+  {
+    "name": "Mineral oils",
+    "reason": "May contain impurities; potential toxicity"
+  },
+  {
+    "name": "Artificial fragrance",
+    "reason": "Allergens; may contain undisclosed chemicals"
+  },
+  {
+    "name": "Sodium Lauryl Sulfate (SLS)",
+    "reason": "Skin and eye irritation"
+  },
+  {
+    "name": "Monoethanolamine (MEA)",
+    "reason": "Skin irritation; toxic"
+  },
+  {
+    "name": "Diethanolamine (DEA)",
+    "reason": "Possible carcinogen"
+  },
+  {
+    "name": "Triethanolamine (TEA)",
+    "reason": "Skin irritation; potential toxicity"
+  },
+  {
+    "name": "Titanium dioxide nanoparticles",
+    "reason": "Potential skin penetration; unknown long-term toxicity"
+  },
+  {
+    "name": "Microplastics",
+    "reason": "Environmental harm; potential health risks"
+  },
+  {
+    "name": "PFAS (Per- and polyfluoroalkyl substances)",
+    "reason": "Linked to cancer; bioaccumulative"
+  },
+  {
+    "name": "Polytetrafluoroethylene (PTFE)",
+    "reason": "PFAS-related; linked to toxicity"
+  },
+  {
+    "name": "PFOA (Perfluorooctanoic acid)",
+    "reason": "Highly toxic PFAS; linked to cancer"
+  },
+  {
+    "name": "PFHxA (Perfluorohexanoic acid)",
+    "reason": "Persistent PFAS; potential toxicity"
+  },
+  {
+    "name": "PFHpA (Perfluoroheptanoic acid)",
+    "reason": "PFAS; bioaccumulative"
+  },
+  {
+    "name": "PFPeA (Perfluoropentanoic acid)",
+    "reason": "PFAS breakdown product"
+  },
+  {
+    "name": "Perfluorobutyric acid",
+    "reason": "PFAS breakdown product; persistent"
+  },
+  {
+    "name": "Perfluorodecalin",
+    "reason": "PFAS; bioaccumulative"
+  },
+  {
+    "name": "Perfluorononyl dimethicone",
+    "reason": "Fluorinated silicone; PFAS carrier"
+  },
+  {
+    "name": "Perfluorooctyl triethoxysilane",
+    "reason": "PFAS; persistent and toxic"
+  },
+  {
+    "name": "Methyl perfluorobutyl ether",
+    "reason": "PFAS; persistent"
+  },
+  {
+    "name": "6:2 Fluorotelomer alcohol (6:2 FTOH)",
+    "reason": "Degrades into toxic PFAS"
+  },
+  {
+    "name": "8:2 Fluorotelomer alcohol (8:2 FTOH)",
+    "reason": "Degrades into toxic PFAS"
+  },
+  {
+    "name": "6:2 Fluorotelomer methacrylate (6:2 FTMA)",
+    "reason": "PFAS precursor"
+  },
+  {
+    "name": "8:2 Fluorotelomer methacrylate (8:2 FTMA)",
+    "reason": "PFAS precursor"
+  },
+  {
+    "name": "6:2 monoPAP",
+    "reason": "PFAS precursor; converts to toxic acids"
+  },
+  {
+    "name": "diPAPs",
+    "reason": "PFAS precursor; environmental toxicity"
+  },
+  {
+    "name": "Fluorinated methicone",
+    "reason": "Hidden PFAS carrier"
+  },
+  {
+    "name": "Fluorinated dimethicone",
+    "reason": "Hidden PFAS carrier"
+  },
+  {
+    "name": "Fluorinated acrylates",
+    "reason": "PFAS-related polymers"
+  },
+  {
+    "name": "Fluorinated methacrylates",
+    "reason": "PFAS-related polymers"
+  },
+  {
+    "name": "Synthetic fluorphlogopite",
+    "reason": "May indicate PFAS-treated materials"
+  },
+  {
+    "name": "Disteardimonium hectorite",
+    "reason": "May be associated with fluorinated compounds"
+  },
+  {
+    "name": "Polyethylene",
+    "reason": "In microplastics posing environmental damage to marine life."
+  }
+]

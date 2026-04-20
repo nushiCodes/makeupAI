@@ -1,0 +1,7 @@
+node_modules/
+uploads/
+frontend/node_modules/
+backend/node_modules/
+vision-key.json
+backend/vision-key.json
+.env
